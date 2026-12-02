@@ -1,7 +1,7 @@
 Summary:	A checkpassword compatible authentication program
 Name:		checkpassword-pam
 Version:	0.99
-Release:	8
+Release:	9
 License:	GPL
 Group:		System/Servers
 URL:		https://checkpasswd-pam.sourceforge.net/
